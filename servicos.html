@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Serviços - CyberSênior</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header class="cabecalho">
+    <div class="container container-cabecalho">
+      <a href="index.html" class="logo">
+        <i class="fas fa-laptop-medical icone-logo" aria-hidden="true"></i>
+        <span class="texto-logo">Cyber<span class="destaque-logo">Sênior</span>
+      </a>
+      
+      <button id="botao-menu-mobile" class="botao-menu-mobile" aria-label="Abrir menu" aria-expanded="false">
+        <i class="fas fa-bars"></i>
+      </button>
+      
+      <nav class="navegacao" aria-label="Menu principal">
+        <ul id="menu-principal" class="menu-principal">
+          <li><a href="index.html" class="link-navegacao" aria-current="page">Início</a></li>
+          <li><a href="sobre.html" class="link-navegacao">Sobre</a></li>
+          <li><a href="servicos.html" class="link-navegacao">Serviços</a></li>
+          <li><a href="ajuda.html" class="link-navegacao">Ajuda</a></li>
+          <li><a href="contato.html" class="link-navegacao">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Seção de Serviços -->
+  <main class="pagina-servicos" id="aula-particular">
+    <section class="servicos" aria-labelledby="titulo-servicos">
+      <div class="container container-servicos">
+        <div class="cabecalho-secao">
+          <h2 id="titulo-servicos" class="titulo-secao">Nossos Serviços</h2>
+          <p class="subtitulo-secao">Escolha o serviço que melhor atende às suas necessidades</p>
+        </div>
+
+        <div class="grid-servicos-detalhados">
+          <div class="cartao-servico">
+            <div class="icone-servico" id="aulas"><i class="fas fa-chalkboard-teacher"></i></div>
+            <h3 class="titulo-cartao">Aulas Particulares</h3>
+            <p class="texto-cartao">Aulas personalizadas, presenciais ou online, com foco em suas dúvidas e no seu ritmo.</p>
+            <a href="contato.html" class="botao botao-acento" >Agende uma aula</a>
+          </div>
+          <div id="suporte-tecnico">
+          </div>
+          <div class="cartao-servico">
+            <div class="icone-servico" id="suporte"><i class="fas fa-headset"></i></div>
+            <h3 class="titulo-cartao">Suporte Técnico</h3>
+            <p class="texto-cartao">Resolvemos problemas técnicos com seus dispositivos de forma clara e segura.</p>
+            <a href="contato.html" class="botao botao-acento">Solicitar suporte</a>
+          </div>
+
+          <div class="cartao-servico" id="oficinas-grupo">
+            <div class="icone-servico" id="oficinas"><i class="fas fa-users"></i></div>
+            <h3 class="titulo-cartao">Oficinas em Grupo</h3>
+            <p class="texto-cartao">Aulas em grupo com temas práticos como redes sociais, videochamadas e pagamentos online.</p>
+            <a href="contato.html" class="botao botao-acento">Ver cronograma</a>
+          </div>
+
+          <div class="cartao-servico" id="seguranca-digital">
+            <div class="icone-servico" id="seguranca-digital"><i class="fas fa-shield-alt"></i></div>
+            <h3 class="titulo-cartao">Segurança Digital</h3>
+            <p class="texto-cartao">Aprenda a se proteger de golpes, criar senhas seguras e usar a internet com confiança.</p>
+            <a href="contato.html" class="botao botao-acento">Quero aprender</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container container-rodape">
+      <div class="grid-rodape">
+        <div class="coluna-rodape">
+          <h3 class="titulo-coluna">CyberSênior</h3>
+          <p class="texto-rodape">Conectando gerações ao mundo digital com paciência, respeito e carinho.</p>
+          <div class="redes-sociais">
+            <a href="https://facebook.com/cybersenior" class="link-rede-social" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://instagram.com/cybersenior" class="link-rede-social" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://youtube.com/cybersenior" class="link-rede-social" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="https://web.whatsapp.com" class="link-rede-social" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        
+        <div class="coluna-rodape">
+          <h3 class="titulo-coluna">Serviços</h3>
+          <ul class="links-rodape">
+            <li><a href="servicos.html#" class="link-rodape">Aulas Particulares</a></li>
+            <li><a href="servicos.html#suporte" class="link-rodape">Suporte Técnico</a></li>
+            <li><a href="servicos.html#oficinas" class="link-rodape">Oficinas em Grupo</a></li>
+            <li><a href="servicos.html#seguranca" class="link-rodape">Segurança Digital</a></li>
+          </ul>
+        </div>
+        
+        <div class="coluna-rodape">
+          <h3 class="titulo-coluna">Links Rápidos</h3>
+          <ul class="links-rodape">
+            <li><a href="index.html" class="link-rodape">Início</a></li>
+            <li><a href="sobre.html" class="link-rodape">Sobre Nós</a></li>
+            <li><a href="servicos.html" class="link-rodape">Serviços</a></li>
+            <li><a href="ajuda.html" class="link-rodape">Perguntas Frequentes</a></li>
+            <li><a href="contato.html" class="link-rodape">Agendamento</a></li>
+            
+          </ul>
+        </div>
+        
+        <div class="coluna-rodape">
+          <h3 class="titulo-coluna">Contato</h3>
+          <div class="info-contato">
+            <i class="fas fa-map-marker-alt icone-contato" aria-hidden="true"></i>
+            <span>Av. Paulista, 1000 - São Paulo, SP</span>
+          </div>
+          <div class="info-contato">
+            <i class="fas fa-phone icone-contato" aria-hidden="true"></i>
+            <span>(11) 4002-8922</span>
+          </div>
+          <div class="info-contato">
+            <i class="fas fa-envelope icone-contato" aria-hidden="true"></i>
+            <span>contato@cybersenior.com.br</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="copyright">
+        <p>&copy; 2025 CyberSênior. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

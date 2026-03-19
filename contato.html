@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato - CyberSênior</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header class="cabecalho">
+    <div class="container container-cabecalho">
+      <a href="index.html" class="logo">
+        <i class="fas fa-laptop-medical icone-logo" aria-hidden="true"></i>
+        <span class="texto-logo">Cyber<span class="destaque-logo">Sênior</span>
+      </a>
+      
+      <button id="botao-menu-mobile" class="botao-menu-mobile" aria-label="Abrir menu" aria-expanded="false">
+        <i class="fas fa-bars"></i>
+      </button>
+      
+      <nav class="navegacao" aria-label="Menu principal">
+        <ul id="menu-principal" class="menu-principal">
+          <li><a href="index.html" class="link-navegacao" aria-current="page">Início</a></li>
+          <li><a href="sobre.html" class="link-navegacao">Sobre</a></li>
+          <li><a href="servicos.html" class="link-navegacao">Serviços</a></li>
+          <li><a href="ajuda.html" class="link-navegacao">Ajuda</a></li>
+          <li><a href="contato.html" class="link-navegacao">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Seção Contato -->
+  <section class="contato" aria-labelledby="titulo-contato">
+    <div class="container container-contato">
+      <h2 id="titulo-contato" class="titulo-secao">Fale Conosco</h2>
+      <p class="subtitulo-secao">Tire suas dúvidas, agende uma aula ou envie uma mensagem</p>
+
+      <div class="grid-contato">
+        <form class="formulario-contato" id="formularioContato" action="" method="post">
+          <label for="nome">Nome completo:</label>
+          <input type="text" id="nome" name="nome" required placeholder="Seu nome" />
+
+          <label for="email">E-mail:</label>
+          <input type="email" id="email" name="email" required placeholder="seuemail@exemplo.com" />
+
+          <label for="telefone">Telefone (opcional):</label>
+          <input type="tel" id="telefone" name="telefone" placeholder="(11) 91234-5678" />
+
+          <label for="mensagem">Mensagem:</label>
+          <textarea id="mensagem" name="mensagem" rows="5" required placeholder="Digite sua mensagem..."></textarea>
+
+          <button type="submit" class="botao botao-primario">Enviar Mensagem</button>
+        </form>
+
+        <div class="informacoes-contato">
+          <h3>Informações de Contato</h3>
+          <p><i class="fas fa-map-marker-alt"></i> Av. Paulista, 1000 - São Paulo, SP</p>
+          <p><i class="fas fa-phone"></i> (11) 4002-8922</p>
+          <p><i class="fas fa-envelope"></i> contato@cybersenior.com.br</p>
+
+          <h3>Redes Sociais</h3>
+          <div class="redes-sociais">
+            <a href="https://facebook.com/cybersenior" class="link-rede-social" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://instagram.com/cybersenior" class="link-rede-social" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://youtube.com/cybersenior" class="link-rede-social" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="https://web.whatsapp.com" class="link-rede-social" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+   <footer class="rodape">
+    <div class="container container-rodape">
+      <div class="grid-rodape">
+        <div class="coluna-rodape">
+          <h3 class="titulo-coluna">CyberSênior</h3>
+          <p class="texto-rodape">Conectando gerações ao mundo digital com paciência, respeito e carinho.</p>
+          <div class="redes-sociais">
+            <a href="https://facebook.com/cybersenior" class="link-rede-social" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://instagram.com/cybersenior" class="link-rede-social" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://youtube.com/cybersenior" class="link-rede-social" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="https://web.whatsapp.com" class="link-rede-social" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        
+        <div class="coluna-rodape">
+          <h3 class="titulo-coluna">Serviços</h3>
+          <ul class="links-rodape">
+            <li><a href="servicos.html#aulas" class="link-rodape">Aulas Particulares</a></li>
+            <li><a href="servicos.html#suporte" class="link-rodape">Suporte Técnico</a></li>
+            <li><a href="servicos.html#oficinas" class="link-rodape">Oficinas em Grupo</a></li>
+            <li><a href="servicos.html#seguranca" class="link-rodape">Segurança Digital</a></li>
+          </ul>
+        </div>
+        
+        <div class="coluna-rodape">
+          <h3 class="titulo-coluna">Links Rápidos</h3>
+          <ul class="links-rodape">
+            <li><a href="index.html" class="link-rodape">Início</a></li>
+            <li><a href="sobre.html" class="link-rodape">Sobre Nós</a></li>
+            <li><a href="servicos.html" class="link-rodape">Serviços</a></li>
+            <li><a href="ajuda.html" class="link-rodape">Perguntas Frequentes</a></li>
+            <li><a href="contato.html" class="link-rodape">Agendamento</a></li>
+            
+          </ul>
+        </div>
+        
+        <div class="coluna-rodape">
+          <h3 class="titulo-coluna">Contato</h3>
+          <div class="info-contato">
+            <i class="fas fa-map-marker-alt icone-contato" aria-hidden="true"></i>
+            <span>Av. Paulista, 1000 - São Paulo, SP</span>
+          </div>
+          <div class="info-contato">
+            <i class="fas fa-phone icone-contato" aria-hidden="true"></i>
+            <span>(11) 4002-8922</span>
+          </div>
+          <div class="info-contato">
+            <i class="fas fa-envelope icone-contato" aria-hidden="true"></i>
+            <span>contato@cybersenior.com.br</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="copyright">
+        <p>&copy; 2025 CyberSênior. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
