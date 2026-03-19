@@ -214,52 +214,42 @@
     font-size: 1.8rem;
     color: var(--cinza-escuro);
     cursor: pointer;
+    z-index: 1100;
+    position: relative;
+    transition: var(--transicao);
   }
-  
+
   /* Navegação principal */
   .navegacao ul {
     display: flex;
     list-style: none;
   }
+
   /* MENU HORIZONTAL NO DESKTOP */
-.menu-principal {
-  display: flex;
-  gap: 2rem;
-  list-style: none;
-}
-
-/* MENU ESCONDIDO NO MOBILE */
-.botao-menu-mobile {
-  display: none;
-}
-
-/* ATIVA MENU MOBILE (APENAS EM TELAS PEQUENAS) */
-@media (max-width: 768px) {
   .menu-principal {
-    display: none;
-    flex-direction: column;
-    background-color: var(--branco);
-    position: absolute;
-    top: 100%;
-    right: 0;
-    width: 200px;
-    padding: 1rem;
-    box-shadow: var(--sombra-suave);
-    z-index: 1000;
-  }
-
-  .menu-principal.ativo {
     display: flex;
+    gap: 2rem;
+    list-style: none;
   }
 
-  .botao-menu-mobile {
-    display: block;
-    background: none;
-    border: none;
-    font-size: 2rem;
-    cursor: pointer;
+  /* Overlay escuro ao abrir o menu mobile */
+  .overlay-menu {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+    opacity: 0;
+    transition: opacity 0.3s ease;
   }
-}
+
+  .overlay-menu.ativo {
+    display: block;
+    opacity: 1;
+  }
   .navegacao ul li {
     margin-left: 30px;
   }
@@ -886,32 +876,47 @@
     .botao-menu-mobile {
       display: block;
     }
-    
-    .navegacao ul {
-      display: none;
-      position: absolute;
-      top: 100%;
-      left: 0;
-      width: 100%;
-      background: var(--branco);
-      flex-direction: column;
-      padding: 20px 0;
-      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
-    }
-    
-    .navegacao ul.mostrar {
+
+    .menu-principal {
       display: flex;
+      flex-direction: column;
+      position: fixed;
+      top: 0;
+      right: -280px;
+      width: 280px;
+      height: 100vh;
+      background: var(--branco);
+      padding: 80px 0 30px;
+      box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+      z-index: 1050;
+      transition: right 0.3s ease;
+      overflow-y: auto;
+      gap: 0;
     }
-    
+
+    .menu-principal.ativo {
+      right: 0;
+    }
+
     .navegacao ul li {
       margin: 0;
       text-align: center;
       width: 100%;
     }
-    
+
     .link-navegacao {
       display: block;
-      padding: 15px;
+      padding: 18px 30px;
+      font-size: 1.2rem;
+      border-bottom: 1px solid var(--cinza-medio);
+    }
+
+    .link-navegacao:hover {
+      background-color: var(--cinza-claro);
+    }
+
+    .link-navegacao:after {
+      display: none;
     }
     
     .botoes-hero {
